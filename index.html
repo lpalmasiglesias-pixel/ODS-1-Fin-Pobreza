@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ODS 1 - Fin de la Pobreza</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --ods-red: #e5243b;
+            --ods-bg: #fff1f2;
+            --ods-border: #fca5a5;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+        }
+
+        .container-box {
+            background-color: var(--ods-bg);
+            border: 4px solid var(--ods-border);
+            padding: 24px;
+            margin: 20px 0;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        }
+
+        .nav-link {
+            transition: all 0.3s;
+            padding: 8px 16px;
+            border-radius: 6px;
+        }
+
+        .nav-link:hover {
+            background-color: var(--ods-red);
+            color: white;
+        }
+
+        .active-view {
+            display: block !important;
+        }
+
+        .hidden-view {
+            display: none;
+        }
+
+        h2 {
+            color: var(--ods-red);
+            font-weight: bold;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            display: block;
+            margin: 15px auto;
+        }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 8px;
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        /* Estilo del botón de la infografía */
+        .btn-infografia {
+            background-color: white;
+            color: var(--ods-red);
+            font-weight: bold;
+            padding: 12px 24px;
+            border-radius: 9999px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            margin-top: 20px;
+            text-decoration: none;
+        }
+
+        .btn-infografia:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+            background-color: #fef2f2;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-5xl mx-auto px-4 py-4">
+            <h1 class="text-3xl font-extrabold text-red-600">ODS 1: FIN DE LA POBREZA</h1>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 py-8">
+
+        <!-- NAVEGACIÓN (Contenedor 1) -->
+        <nav class="container-box bg-white flex flex-wrap gap-4 justify-center items-center">
+            <a href="#" onclick="showPage('index')" class="nav-link font-bold border-b-2 border-red-600">Página Principal</a>
+            <a href="#" onclick="showPage('secundaria')" class="nav-link font-bold border-b-2 border-red-300">Datos Destacables</a>
+            <span class="text-gray-300">|</span>
+            <a href="#elemento1" class="nav-link text-sm">Visual</a>
+            <a href="#elemento2" class="nav-link text-sm">Metas/Texto</a>
+            <a href="#elemento3" class="nav-link text-sm">Enlaces</a>
+            <a href="#elemento4" class="nav-link text-sm">Multimedia</a>
+        </nav>
+
+        <!-- VISTA INDEX (Página Principal) -->
+        <div id="index-view" class="active-view">
+            <div class="mb-8 p-6 bg-red-50 border-l-8 border-red-600 rounded-r-lg">
+                <p class="text-lg italic">"Poner fin a la pobreza en todas sus formas en todo el mundo."</p>
+            </div>
+
+            <!-- Elemento 1: Fotografía -->
+            <section id="elemento1" class="container-box">
+                <h2>Impacto Visual de la Realidad</h2>
+                <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=1000&auto=format&fit=crop" alt="[Imagen de niños en situación vulnerable]">
+                <p class="text-center text-sm text-gray-500 mt-2">[Imagen: Cooperación internacional y ayuda humanitaria]</p>
+            </section>
+
+            <!-- Elemento 2: Metas -->
+            <section id="elemento2" class="container-box">
+                <h2>Objetivos y Metas de la Agenda 2030</h2>
+                <p class="mb-4">Para 2030, el objetivo principal es erradicar la pobreza extrema para todas las personas en el mundo, actualmente medida por un ingreso por persona inferior a 2,15 dólares al día.</p>
+                
+                <img src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?q=80&w=600&auto=format&fit=crop" alt="[Imagen de manos unidas]">
+                
+                <h3 class="font-bold mt-6 mb-2">Protección Social y Recursos</h3>
+                <p class="mb-4">Es fundamental implementar a nivel nacional sistemas y medidas apropiados de protección social para todos, y lograr una amplia cobertura de los pobres y los vulnerables.</p>
+                
+                <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?q=80&w=600&auto=format&fit=crop" alt="[Imagen de comunidad trabajando]">
+                
+                <h3 class="font-bold mt-6 mb-2">Resiliencia ante Desastres</h3>
+                <p>Fomentar la resiliencia de los pobres y las personas que se encuentran en situaciones vulnerables y reducir su exposición y vulnerabilidad a los fenómenos extremos relacionados con el clima y otros desastres económicos.</p>
+            </section>
+
+            <!-- Elemento 3: Links -->
+            <section id="elemento3" class="container-box">
+                <h2>Recursos para saber más</h2>
+                <ul class="list-disc ml-6 space-y-3">
+                    <li>Consulta el portal oficial de la ONU sobre el <a href="https://www.un.org/sustainabledevelopment/es/poverty/" target="_blank" class="text-blue-600 underline">Desarrollo Sostenible</a>.</li>
+                    <li>Informe de seguimiento del <a href="https://unstats.un.org/sdgs/report/2023/" target="_blank" class="text-blue-600 underline">Banco Mundial sobre Pobreza</a>.</li>
+                    <li>Guía de acción rápida de <a href="https://www.undp.org/es/sustainable-development-goals/fin-de-la-pobreza" target="_blank" class="text-blue-600 underline">PNUD para el ODS 1</a>.</li>
+                </ul>
+            </section>
+
+            <!-- Elemento 4: Infografía -->
+            <section id="elemento4" class="container-box">
+                <h2>Infografía del ODS 1</h2>
+                <div class="bg-red-600 text-white p-8 rounded-lg text-center flex flex-col items-center">
+                    <div class="text-6xl font-bold mb-4">1/10</div>
+                    <p class="text-xl">Personas en el mundo viven con menos de $1.90 al día.</p>
+                    <div class="w-full h-2 bg-red-400 mt-6 rounded-full overflow-hidden">
+                        <div class="bg-white h-full w-1/10"></div>
+                    </div>
+                    
+                    <!-- Botón para ver la infografía PDF -->
+                    <a href="https://www.un.org/sustainabledevelopment/wp-content/uploads/sites/3/2024/01/2309739_S_SDG_2023_infographics_1-1.pdf" target="_blank" class="btn-infografia">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd" d="M4 4a2 2 0 012-2h4.586A2 2 0 0112 2.586L15.414 6A2 2 0 0116 7.414V16a2 2 0 01-2 2H6a2 2 0 01-2-2V4z" clip-rule="evenodd" />
+                        </svg>
+                        Ver Infografía Completa (PDF)
+                    </a>
+                    
+                    <p class="mt-4 text-sm opacity-80 italic">Haz clic arriba para acceder a los datos oficiales de 2023.</p>
+                </div>
+            </section>
+        </div>
+
+        <!-- VISTA SECUNDARIA (Datos Destacables) -->
+        <div id="secundaria-view" class="hidden-view">
+            <div class="mb-8 p-6 bg-blue-50 border-l-8 border-blue-600 rounded-r-lg">
+                <p class="text-lg italic">Explora las cifras, estadísticas y la realidad actual de la pobreza global.</p>
+            </div>
+
+            <!-- Elemento 1: Fotografía Secundaria -->
+            <section id="secundaria-e1" class="container-box">
+                <h2>Realidad Estadística</h2>
+                <img src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?q=80&w=1000&auto=format&fit=crop" alt="[Imagen de gráfico de crecimiento económico]">
+                <p class="text-center text-sm text-gray-500 mt-2">[Imagen: Contrastes económicos en zonas urbanas]</p>
+            </section>
+
+            <!-- Elemento 2: Datos Destacables -->
+            <section id="secundaria-e2" class="container-box">
+                <h2>Cifras que debemos conocer</h2>
+                <p class="mb-4">Más de 700 millones de personas aún viven en condiciones de pobreza extrema y luchan para satisfacer sus necesidades más básicas, como la salud, la educación y el acceso al agua.</p>
+                
+                <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?q=80&w=600&auto=format&fit=crop" alt="[Imagen de educación precaria]">
+                
+                <h3 class="font-bold mt-6 mb-2">Desigualdad de Género</h3>
+                <p class="mb-4">Por cada 100 hombres de entre 25 y 34 años que viven en la pobreza extrema, hay 122 mujeres. La brecha de género sigue siendo un obstáculo crítico.</p>
+                
+                <img src="https://images.unsplash.com/photo-1531206715517-5ca1613d9068?q=80&w=600&auto=format&fit=crop" alt="[Imagen de niños sonriendo]">
+                
+                <h3 class="font-bold mt-6 mb-2">Impacto del COVID-19</h3>
+                <p>La pandemia de la COVID-19 provocó el primer aumento de la pobreza extrema en una generación, empujando a millones de personas más a esta situación.</p>
+            </section>
+
+            <!-- Elemento 3: Noticias -->
+            <section id="secundaria-e3" class="container-box">
+                <h2>Últimas Noticias</h2>
+                <ul class="list-disc ml-6 space-y-3">
+                    <li><a href="https://news.un.org/es/story/2023/10/1524817" target="_blank" class="text-blue-600 underline">ONU: El progreso hacia el fin de la pobreza se estanca</a>.</li>
+                    <li><a href="https://elpais.com/planeta-futuro/" target="_blank" class="text-blue-600 underline">Planeta Futuro: Reportajes sobre desarrollo humano</a>.</li>
+                    <li><a href="https://www.efe.com/efe/espana/sociedad/pobreza" target="_blank" class="text-blue-600 underline">Agencia EFE: Actualidad sobre vulnerabilidad social</a>.</li>
+                </ul>
+            </section>
+
+            <!-- Elemento 4: Vídeo (Sustituido anteriormente) -->
+            <section id="secundaria-e4" class="container-box">
+                <h2>Multimedia: ¿Qué es la pobreza?</h2>
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/ustRO3EG_-8" title="¿Qué es la pobreza?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <p class="mt-4 text-center text-sm font-semibold">Video informativo sobre los conceptos fundamentales de la pobreza.</p>
+            </section>
+        </div>
+
+    </main>
+
+    <footer class="bg-gray-800 text-white py-8 mt-12 text-center">
+        <p>Proyecto Educativo Agenda 2030 - ODS 1</p>
+        <p class="text-sm opacity-50 mt-2">Creado con fines de aprendizaje</p>
+    </footer>
+
+    <script>
+        function showPage(page) {
+            const index = document.getElementById('index-view');
+            const secundaria = document.getElementById('secundaria-view');
+            
+            if (page === 'index') {
+                index.classList.add('active-view');
+                index.classList.remove('hidden-view');
+                secundaria.classList.add('hidden-view');
+                secundaria.classList.remove('active-view');
+                window.scrollTo(0, 0);
+            } else {
+                secundaria.classList.add('active-view');
+                secundaria.classList.remove('hidden-view');
+                index.classList.add('hidden-view');
+                index.classList.remove('active-view');
+                window.scrollTo(0, 0);
+            }
+        }
+    </script>
+</body>
+</html>
